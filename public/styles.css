@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 2rem;
+    color: #333;
+}
+
+h1 {
+    color: #2a7ae2;
+}
+
+a {
+    text-decoration: none;
+    color: #0074d9;
+}
+
+a:hover {
+    text-decoration: underline;
+}
